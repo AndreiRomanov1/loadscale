@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LoadScale — Offline Load Volume &amp; Moving Quotes</title>
+  <meta name="description" content="Measure load volume, moving boxes, and truck capacity from a single photo — 100% offline on Android. Built-in client bookmarks, signatures, and profit tracking." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <style>
+    :root {
+      --bg: #060912;
+      --surface: #0E1526;
+      --card: rgba(20, 28, 48, 0.72);
+      --border: rgba(255, 255, 255, 0.10);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --blue: #0A84FF;
+      --mint: #30D158;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(10, 132, 255, 0.22), transparent 65%),
+        linear-gradient(180deg, #060912 0%, #091022 100%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 32px 24px 72px; }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 40px; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--text); }
+    .brand img { width: 44px; height: 44px; border-radius: 11px; box-shadow: 0 8px 24px rgba(10,132,255,0.35); }
+    .brand span { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+    .nav-links { display: flex; gap: 22px; font-size: 14.5px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .nav-links a:hover { color: var(--text); }
+    .hero { padding: 64px 0 48px; text-align: center; }
+    .badge {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      background: rgba(48, 209, 88, 0.14); color: #5BE37C; border: 1px solid rgba(48, 209, 88, 0.34);
+      margin-bottom: 20px;
+    }
+    h1 { font-size: clamp(34px, 5vw, 54px); font-weight: 900; line-height: 1.08; letter-spacing: -0.03em; margin-bottom: 18px; }
+    h1 span {
+      background: linear-gradient(90deg, #60A5FA, #34D399);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .lead { color: var(--muted); font-size: 18px; max-width: 660px; margin: 0 auto 32px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px; margin-top: 24px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 24px;
+    }
+    .card h3 { font-size: 17px; margin-bottom: 8px; color: #FFFFFF; }
+    .card p { font-size: 14.5px; color: var(--muted); }
+    footer {
+      margin-top: 64px; padding-top: 28px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px;
+      font-size: 14px; color: var(--muted);
+    }
+    footer a { color: #60A5FA; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a class="brand" href="./">
+        <img src="assets/icon.png" alt="LoadScale icon" />
+        <span>LoadScale</span>
+      </a>
+      <div class="nav-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:Site5554244@gmail.com">Support</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="badge">100% Offline &middot; Android</div>
+      <h1>Instant Load Volume<br/>&amp; <span>Moving Quotes</span></h1>
+      <p class="lead">
+        Estimate cubic yards, cubic meters, moving boxes, and truck load capacity directly from a single smartphone photo — with zero cloud servers and built-in client job management.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>On-Device Volume &amp; Depth</h3>
+        <p>Measure boxes, furniture, and junk loads from any camera photo or client SMS image in seconds, completely offline on your phone.</p>
+      </div>
+      <div class="card">
+        <h3>Truck Fit &amp; Box Estimator</h3>
+        <p>Visualize cargo fill across Pickup, Cargo Van, Dump Trailer, and Box Truck profiles alongside standard US &amp; EU moving box counts.</p>
+      </div>
+      <div class="card">
+        <h3>Client Bookmarks &amp; Routes</h3>
+        <p>Store pickup addresses, GPS pins, arrival times, load durations, and open Google Maps, WhatsApp, SMS, or phone calls in one tap.</p>
+      </div>
+      <div class="card">
+        <h3>On-Screen Signatures &amp; Receipts</h3>
+        <p>Capture customer approval right on your phone screen and export clean PNG work orders and receipts ready to share.</p>
+      </div>
+      <div class="card">
+        <h3>Owner Profit &amp; Expense Hub</h3>
+        <p>Track revenue, fuel, crew pay, dump fees, net profit margin, pre-trip checklists, tax CSV exports, and offline JSON backups.</p>
+      </div>
+      <div class="card">
+        <h3>US &amp; Europe · 11 Languages</h3>
+        <p>Switch seamlessly between US Imperial (yd³, ft, lbs) and EU Metric (m³, cm, kg) in 11 built-in languages.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>&copy; 2026 LoadScale &middot; Support: <a href="mailto:Site5554244@gmail.com">Site5554244@gmail.com</a></div>
+      <div>
+        <a href="privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp;
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
